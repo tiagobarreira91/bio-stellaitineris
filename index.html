@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stella Itineris</title>
+  <meta name="robots" content="noindex">
+  <!-- Fallback sem JS: vai para /pt -->
+  <noscript><meta http-equiv="refresh" content="0; url=/pt"></noscript>
+  <script>
+    /* Detecta idioma do browser e redireciona */
+    var lang = (navigator.language || navigator.userLanguage || 'pt').toLowerCase();
+    location.replace(lang.indexOf('es') === 0 ? '/es' : '/pt');
+  </script>
+</head>
+<body>
+  <!-- Visível apenas se o JS falhar e o noscript não funcionar -->
+  <p style="font-family:serif;text-align:center;margin-top:40px;">
+    <a href="/pt">Português</a> &nbsp;·&nbsp; <a href="/es">Español</a>
+  </p>
+</body>
+</html>
