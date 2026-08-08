@@ -124,7 +124,8 @@
 
     el.innerHTML =
       '<a href="' + link + '" class="edition-card" target="_blank" rel="noopener"'
-        + ' aria-label="' + escAttr(S.editionCta + ': ' + title) + '">'
+        + ' aria-label="' + escAttr(S.editionCta + ': ' + title) + '"'
+        + ' data-bio-cta="edition_click" data-bio-title="' + escAttr(title) + '">'
         + '<div class="edition-cover">' + coverHtml + '</div>'
         + '<div class="edition-body">'
           + '<span class="edition-label">' + escHtml(S.editionLabel) + '</span>'
@@ -159,7 +160,8 @@
 
       return '<li class="feed-item">'
         + '<a href="' + link + '" class="feed-link" target="_blank" rel="noopener"'
-          + ' aria-label="' + escAttr(S.readCta + ': ' + title) + '">'
+          + ' aria-label="' + escAttr(S.readCta + ': ' + title) + '"'
+          + ' data-bio-cta="article_click" data-bio-title="' + escAttr(title) + '" data-bio-category="' + escAttr(cat) + '">'
           + '<div class="feed-thumb">' + thumbHtml + '</div>'
           + '<div class="feed-text">'
             + (cat  ? '<span class="feed-cat">' + escHtml(cat) + '</span>' : '')
